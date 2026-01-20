@@ -1,0 +1,182 @@
+/* This section deals with body style */
+    body {
+        background-color: white;
+        padding-top: 5%;
+    }
+
+/* This section deals with paragraph and header styles */
+    p {
+        color: black;
+        font-size: 15px;
+        font-family: 'courier';
+    }
+    h1 {
+        font-family: 'Courier';
+        font-size: 24px;
+        margin-bottom: 80pt;
+    }
+    h2 {
+        color: gray;
+        font-family: "Atkinson Hyperlegible Mono", sans-serif;
+        font-size: 12pt;
+        font-weight: 300;
+        font-style: normal;
+        padding: 2%;
+    }
+    #nice{
+        color: white;
+        margin: auto;
+        width: max-content;
+        background-color:rgb(36, 84, 255);
+    }
+
+/* This section deals with divisions */
+    .main {
+        margin: 0;
+        padding: 2%;
+    }
+    .container {
+        display: flex;
+        background-color: white;
+    }
+    .container div {
+        background-color: white;
+        margin: auto;
+        padding: 5px;
+        color: black;
+        font-size: 15px;
+        font-family: 'courier';
+    }
+    .header {
+	    position: absolute;
+    }
+    .header.name {
+	    left: 1.2vw;
+        top: 1.2vw;
+    }
+    .header.index {
+	    right: 1.2vw;
+	    top: 1.2vw;
+    }
+    .info {
+	    opacity: 0%;
+        position: absolute;
+        transition: 0.5s ease-in-out;
+        background-color: transparent;
+    }
+    .appear:hover + .info {
+        display: flex;
+        text-align: center;
+        justify-content: end;
+        opacity: 100%;
+        color: black;
+        background-color: transparent;
+    }
+    .content {
+        display: flex;
+        justify-content: center;
+        align-items: end;
+    }
+    .footer {
+        display: flex;
+        padding: 10px;
+        align-content: center;
+        justify-content: center;
+    }
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+    .aboutrow {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .aboutrow div {
+        padding: 5px;
+        width: 600px
+    }
+/* This section deals with image styles */
+    .pic_container {
+        display: flex;
+        background-color: white;
+    }
+
+    .big > img {
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+    .goober:hover {
+        transition: 0.3s ease-in-out;
+        opacity: 50%;
+    }
+    .grayscale {
+        filter: grayscale(100%);
+
+    }
+    .colorfilter {
+        transition: 0.5s ease-in-out;
+    }
+    .colorfilter:hover {
+        filter: grayscale(0%);
+    }
+    .rounded {
+        clip-path: circle(50%);
+    }
+    .icon {
+        width: 400px;
+        height: auto;
+        filter: grayscale(100%);
+        cursor: pointer;
+    }
+/* This is for link styles */
+a:hover {
+	color: rgb(36, 84, 255);
+	cursor: pointer;
+}
+
+/* This is the inkbleed effect */
+.design{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  position: relative;
+  filter: blur(3px);
+  background: linear-gradient(129deg, #fff 0%, #c7c7c7 100%);
+  transition: filter 0.3s ease-in-out;
+  &:hover{
+    filter: blur(1px);
+  }
+}
+
+main{
+  margin: 0;
+  background-color: white;
+  z-index: 1;
+  width: 100vw;
+  min-height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items:start;
+  filter: contrast(8);
+}
+
+.overlay{
+  position:fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: white;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+  /* make the lighter colors more green */
+  z-index: 10;
+  pointer-events: none;
+}
+
+.border {
+  padding: 2%;
+  border: 1px dashed black;
+  border-radius: 20%;
+}
